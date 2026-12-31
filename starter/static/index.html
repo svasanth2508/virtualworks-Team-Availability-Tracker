@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f4">
+  <meta name="description" content="A simple live view of team availability.">
+  <title>Team Availability — Teamspace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="Teamspace home"><span class="brand-mark">t.</span><span>teamspace</span></a>
+      <span class="live-label"><span class="live-dot"></span> TEAM DIRECTORY</span>
+    </header>
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">YOUR PEOPLE, AT A GLANCE</p>
+      <h1 id="page-title">Team availability</h1>
+      <p class="subhead">See who's around and ready to collaborate.</p>
+      <div class="summary" aria-live="polite">
+        <div class="summary-number"><strong id="available-count">0</strong><span> / <span id="total-count">0</span> available</span></div>
+        <div class="progress-track" aria-hidden="true"><span id="availability-progress"></span></div>
+        <span class="summary-caption">TEAM STATUS</span>
+      </div>
+    </section>
+    <section class="directory" aria-labelledby="directory-title">
+      <div class="section-heading"><div><p class="eyebrow">THE PEOPLE BEHIND THE WORK</p><h2 id="directory-title">Team members</h2></div><span class="member-tag" id="member-tag">0 MEMBERS</span></div>
+      <p id="message" class="message" role="status" aria-live="polite"></p>
+      <section id="members" class="grid" aria-label="Team member availability"></section>
+    </section>
+    <footer><span>TEAMSPACE</span><span>Keep your status up to date.</span></footer>
+  </main>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>
